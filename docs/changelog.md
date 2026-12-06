@@ -16,6 +16,10 @@ See the [Contributing Guide](contributing.md) for details.
 
 ### Fixed
 
+* The `abbr` extension now matches abbreviations which start or end with a
+  non-word character, such as `C++`, `C#`, `.NET` or `U.S.`, and no longer
+  matches them inside a longer word, such as `.NET` in `ASP.NET`. This matches
+  PHP Markdown Extra (#XXXX).
 * Fix a doubled `mailto:` in automatic email links which write the scheme in
   upper or mixed case, such as `<MAILTO:foo@example.com>` (#1733).
 * Fix quadratic rendering time for documents with many links or images, a
